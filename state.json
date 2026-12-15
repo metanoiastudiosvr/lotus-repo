@@ -1,1 +1,271 @@
-{}
+{
+ "apps": {
+  "org.fossify.math": {
+   "max_code": 10,
+   "releases": [
+    {
+     "added": 1797331841528,
+     "code": 8,
+     "features": [],
+     "min_sdk": 26,
+     "name": "1.2.0",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "org.fossify.android.permission.WRITE_GLOBAL_SETTINGS"
+      }
+     ],
+     "sha256": "cbadb649a3622867a62cb7756968db1e67e4a9e20df20b4b2732c998549bcbb6",
+     "signer": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
+     "size": 6900687,
+     "tag": "1.2.0",
+     "target_sdk": 36,
+     "url": "https://github.com/FossifyOrg/Calculator/releases/download/1.2.0/calculator-8-foss-release.apk"
+    },
+    {
+     "added": 1797331843179,
+     "code": 9,
+     "features": [],
+     "min_sdk": 26,
+     "name": "1.3.0",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "org.fossify.android.permission.WRITE_GLOBAL_SETTINGS"
+      }
+     ],
+     "sha256": "42cdad7933094fcdaa1bf6d30f0220e05c78dedbb97d31e72e3b706bd8a6d40e",
+     "signer": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
+     "size": 6999213,
+     "tag": "1.3.0",
+     "target_sdk": 36,
+     "url": "https://github.com/FossifyOrg/Calculator/releases/download/1.3.0/calculator-9-foss-release.apk"
+    },
+    {
+     "added": 1797331844982,
+     "code": 10,
+     "features": [],
+     "min_sdk": 26,
+     "name": "1.4.0",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "org.fossify.android.permission.WRITE_GLOBAL_SETTINGS"
+      }
+     ],
+     "sha256": "7c5443c22d6d62c67dfe80df33ea9161ff0fa440f92590bcb45d7008b57613ed",
+     "signer": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292",
+     "size": 7047681,
+     "tag": "1.4.0",
+     "target_sdk": 36,
+     "url": "https://github.com/FossifyOrg/Calculator/releases/download/1.4.0/calculator-10-foss-release.apk"
+    }
+   ],
+   "seen": {
+    "310222877": "listed",
+    "329142246": "listed",
+    "348353066": "listed"
+   }
+  },
+  "org.schabi.newpipe": {
+   "max_code": 1017,
+   "releases": [
+    {
+     "added": 1797331835464,
+     "code": 1015,
+     "features": [],
+     "min_sdk": 23,
+     "name": "0.29.1",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "android.permission.INTERNET"
+      },
+      {
+       "name": "android.permission.WAKE_LOCK"
+      },
+      {
+       "name": "android.permission.ACCESS_NETWORK_STATE"
+      },
+      {
+       "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+      },
+      {
+       "name": "android.permission.SYSTEM_ALERT_WINDOW"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      },
+      {
+       "name": "android.permission.POST_NOTIFICATIONS"
+      },
+      {
+       "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+      },
+      {
+       "name": "org.schabi.newpipe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      },
+      {
+       "name": "android.permission.READ_EXTERNAL_STORAGE"
+      }
+     ],
+     "sha256": "18447bfb1e06d113edc88df93f471827280de06f6f3d4dc42f56f28b9c1bab79",
+     "signer": "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab",
+     "size": 11507122,
+     "tag": "v0.29.1",
+     "target_sdk": 35,
+     "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.1/NewPipe_v0.29.1.apk"
+    },
+    {
+     "added": 1797331838198,
+     "code": 1016,
+     "features": [],
+     "min_sdk": 23,
+     "name": "0.29.2",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "android.permission.INTERNET"
+      },
+      {
+       "name": "android.permission.WAKE_LOCK"
+      },
+      {
+       "name": "android.permission.ACCESS_NETWORK_STATE"
+      },
+      {
+       "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+      },
+      {
+       "name": "android.permission.SYSTEM_ALERT_WINDOW"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      },
+      {
+       "name": "android.permission.POST_NOTIFICATIONS"
+      },
+      {
+       "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+      },
+      {
+       "name": "org.schabi.newpipe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      },
+      {
+       "name": "android.permission.READ_EXTERNAL_STORAGE"
+      }
+     ],
+     "sha256": "318bd6a51f216027ba340f2934e59fa9c0d078d0f2f526a4af84354aee60651f",
+     "signer": "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab",
+     "size": 16980865,
+     "tag": "v0.29.2",
+     "target_sdk": 35,
+     "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.2/NewPipe_v0.29.2.apk"
+    },
+    {
+     "added": 1797331839725,
+     "code": 1017,
+     "features": [],
+     "min_sdk": 23,
+     "name": "0.29.3",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "android.permission.INTERNET"
+      },
+      {
+       "name": "android.permission.WAKE_LOCK"
+      },
+      {
+       "name": "android.permission.ACCESS_NETWORK_STATE"
+      },
+      {
+       "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+      },
+      {
+       "name": "android.permission.SYSTEM_ALERT_WINDOW"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      },
+      {
+       "name": "android.permission.POST_NOTIFICATIONS"
+      },
+      {
+       "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+      },
+      {
+       "name": "org.schabi.newpipe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      },
+      {
+       "name": "android.permission.READ_EXTERNAL_STORAGE"
+      }
+     ],
+     "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
+     "signer": "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab",
+     "size": 16980865,
+     "tag": "v0.29.3",
+     "target_sdk": 35,
+     "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk"
+    }
+   ],
+   "seen": {
+    "516119875": "listed",
+    "721863393": "listed",
+    "730910872": "listed"
+   }
+  }
+ },
+ "published": {
+  "content": "dd6874410e0bed11faf8cee64cc7d9dac778d0f9b8dbcc7bad25b643fcff5b33",
+  "timestamp": 1797331846447
+ }
+}
