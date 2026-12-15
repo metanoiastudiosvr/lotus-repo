@@ -1,0 +1,48 @@
+# The apps in the Lotus Store's own repository.
+#
+# An app is added here only after its first version was reviewed (see README.md). From
+# then on the bot takes in each new stable GitHub release by itself, but only if every
+# APK is signed with the certificate pinned below (`signer`: its SHA-256, lowercase hex).
+# A different key, or a key rotation, is refused and goes back to review.
+#
+# Fields: id (package name), github (owner/repo), signer, name, summary, categories,
+# license (SPDX), source, issues, website, reviewed (date and what was checked),
+# asset (a regular expression the APK's file name must match whole), metadata (the
+# app's fastlane folder, for its icon and description), size_limit_mb (at most 95),
+# keep (how many versions are listed).
+
+[[app]]
+id = "org.schabi.newpipe"
+github = "TeamNewPipe/NewPipe"
+# Checked 2026-12-15: NewPipe_v0.29.3.apk (versionCode 1017) verifies with apksigner,
+# one signer (v1, v2, v3), CN=Christian Schabesberger; F-Droid's metadata lists the same
+# key in AllowedAPKSigningKeys.
+signer = "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab"
+name = "NewPipe"
+summary = "A light YouTube client without Google's services or ads"
+categories = ["Internet", "Multimedia"]
+license = "GPL-3.0-or-later"
+source = "https://github.com/TeamNewPipe/NewPipe"
+issues = "https://github.com/TeamNewPipe/NewPipe/issues"
+website = "https://newpipe.net"
+reviewed = "2026-12-15: 0.29.3 (1017)"
+asset = 'NewPipe_v[0-9.]+\.apk'
+metadata = "fastlane/metadata/android/en-US"
+
+[[app]]
+id = "org.fossify.math"
+github = "FossifyOrg/Calculator"
+# Checked 2026-12-15: calculator-10-foss-release.apk (versionCode 10) verifies with
+# apksigner, one signer (v2), CN=Naveen Singh, O=Fossify; F-Droid's metadata lists the
+# same key in AllowedAPKSigningKeys.
+signer = "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+name = "Fossify Calculator"
+summary = "A simple calculator, free of ads and trackers"
+categories = ["Calculator", "System"]
+license = "GPL-3.0-only"
+source = "https://github.com/FossifyOrg/Calculator"
+issues = "https://github.com/FossifyOrg/Calculator/issues"
+website = "https://www.fossify.org"
+reviewed = "2026-12-15: 1.4.0 (10)"
+asset = 'calculator-[0-9]+-foss-release\.apk'
+metadata = "fastlane/metadata/android/en-US"

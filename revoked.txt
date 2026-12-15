@@ -1,0 +1,13 @@
+# The Lotus Store repository's revoke list: apps and versions pulled from it.
+#
+# Same format as the list built into the Lotus Store (Heion OS, D140). This file is signed
+# inside entry.jar, so a phone can trust it as it trusts the index; a pulled version is
+# also never listed in the index.
+#
+# One line per entry, four fields:
+#   package   versions   signer   reason
+# versions: *  (every version) or <N (version codes below N)
+# signer:   *  (any key) or the SHA-256 of the signing certificate, lowercase hex
+# reason:   malware | stolen-key | privacy | security
+#
+# Add an entry only with a source (a link in a comment above it).

@@ -1,0 +1,90 @@
+# The release bot: takes in the listed apps' new GitHub releases, checks each APK's
+# signer against the pinned key, signs the index and publishes it on GitHub Pages.
+name: Publish the repository
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *" # daily
+  workflow_dispatch:
+  pull_request: # tests and the list's format only; no key, no publishing
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Generator tests
+        run: python3 -I -m unittest discover -s bot/tests -v
+      - name: The app list and revoke list read
+        run: python3 -I bot/lotus_repo.py check --apps apps.toml --revoked revoked.txt
+
+  build:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # to commit state.json
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          packages: "build-tools;36.0.0"
+          log-accepted-android-sdk-licenses: false
+      - name: Build and sign
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          KEYSTORE_B64: ${{ secrets.LOTUS_REPO_KEYSTORE }}
+          LOTUS_REPO_KEYSTORE_PASSWORD: ${{ secrets.LOTUS_REPO_KEYSTORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          export LOTUS_BUILD_TOOLS="$ANDROID_HOME/build-tools/36.0.0"
+          export LOTUS_REPO_KEYSTORE="$RUNNER_TEMP/lotus-repo.p12"
+          umask 077
+          printf '%s' "$KEYSTORE_B64" | base64 -d > "$LOTUS_REPO_KEYSTORE"
+          python3 -I bot/lotus_repo.py build \
+            --apps apps.toml --state state.json --revoked revoked.txt \
+            --icon lotus.png --out _site/repo \
+            --address "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/repo"
+          rm -f "$LOTUS_REPO_KEYSTORE"
+          cp site/index.html _site/index.html
+      - name: Remember what was taken in
+        run: |
+          if ! git diff --quiet state.json; then
+            git config user.name "lotus-repo-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Bot: state after run ${GITHUB_RUN_ID}" state.json
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
