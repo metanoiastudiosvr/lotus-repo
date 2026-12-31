@@ -83,7 +83,7 @@
    }
   },
   "org.schabi.newpipe": {
-   "max_code": 1017,
+   "max_code": 1018,
    "releases": [
     {
      "added": 1797331835464,
@@ -255,17 +255,75 @@
      "tag": "v0.29.3",
      "target_sdk": 35,
      "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk"
+    },
+    {
+     "added": 1798719879258,
+     "code": 1018,
+     "features": [],
+     "min_sdk": 23,
+     "name": "0.29.4",
+     "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+     ],
+     "permissions": [
+      {
+       "name": "android.permission.INTERNET"
+      },
+      {
+       "name": "android.permission.WAKE_LOCK"
+      },
+      {
+       "name": "android.permission.ACCESS_NETWORK_STATE"
+      },
+      {
+       "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+      },
+      {
+       "name": "android.permission.SYSTEM_ALERT_WINDOW"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+      },
+      {
+       "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      },
+      {
+       "name": "android.permission.POST_NOTIFICATIONS"
+      },
+      {
+       "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+      },
+      {
+       "name": "org.schabi.newpipe.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+      },
+      {
+       "name": "android.permission.READ_EXTERNAL_STORAGE"
+      }
+     ],
+     "sha256": "def06224f5d0fbd8381e99bf5099dc2d8981fd358c91ea320834abc46538e0c6",
+     "signer": "cb84069bd68116bafae5ee4ee5b08a567aa6d898404e7cb12f9e756df5cf5cab",
+     "size": 17554749,
+     "tag": "v0.29.4",
+     "target_sdk": 35,
+     "url": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk"
     }
    ],
    "seen": {
     "516119875": "listed",
     "721863393": "listed",
-    "730910872": "listed"
+    "730910872": "listed",
+    "974039358": "listed"
    }
   }
  },
  "published": {
-  "content": "dd6874410e0bed11faf8cee64cc7d9dac778d0f9b8dbcc7bad25b643fcff5b33",
-  "timestamp": 1797331846447
+  "content": "9a51dfe173388973ea767b34f454b7b6c8143c5a6fa4b8ce88b83a14860cec7b",
+  "timestamp": 1798719882974
  }
 }
